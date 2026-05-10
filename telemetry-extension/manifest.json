@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "System Agent (Tracker + Blocker)",
+  "version": "1.0",
+  "description": "Event-driven URL tracker with emergency lockdown mode.",
+  "permissions": [
+    "tabs",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "http://localhost:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}

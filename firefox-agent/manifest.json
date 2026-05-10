@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "System Agent (Firefox Tracker)",
+  "version": "1.0",
+  "description": "Event-driven URL tracker for Firefox.",
+  "permissions": [
+    "tabs",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "http://localhost:8000/*"
+  ],
+  "background": {
+    "scripts": ["background.js"] 
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "telemetry-agent@your-system.local",
+      "strict_min_version": "109.0"
+    }
+  }
+}
